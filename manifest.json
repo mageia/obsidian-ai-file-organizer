@@ -1,9 +1,9 @@
 {
-  "id": "obsidian-ai-file-organizer",
+  "id": "ai-file-organizer",
   "name": "AI File Organizer",
   "version": "1.0.0",
   "minAppVersion": "1.0.0",
-  "description": "AI-powered file organizer - automatically classify and organize your notes using Claude, OpenAI, or Ollama",
+  "description": "AI-powered file organizer - automatically classify and organize your notes using Claude, OpenAI, or Ollama.",
   "author": "Mageia",
   "authorUrl": "https://github.com/mageia",
   "isDesktopOnly": false
