@@ -1,0 +1,178 @@
+{
+  "llmProvider": "openai",
+  "claudeApiKey": "",
+  "claudeModel": "claude-sonnet-4-20250514",
+  "openaiApiKey": "sk-4DK7qZjsrbekOqI1Y0rEqmwH70BTQ9R5947zaRz7pFLUUI3m",
+  "openaiModel": "gpt-4o-mini",
+  "openaiBaseUrl": "http://34.174.244.170:18880/openai/api/v1",
+  "ollamaEndpoint": "http://localhost:11434",
+  "ollamaModel": "llama3.2",
+  "watchEnabled": true,
+  "watchFolders": [
+    "Clippings",
+    "00-Inbox"
+  ],
+  "directories": [
+    {
+      "path": "00-Inbox",
+      "description": "",
+      "enabled": true
+    },
+    {
+      "path": "01-技术",
+      "description": "",
+      "enabled": true
+    },
+    {
+      "path": "01-技术/AI",
+      "description": "",
+      "enabled": true
+    },
+    {
+      "path": "01-技术/AI/RAG",
+      "description": "",
+      "enabled": true
+    },
+    {
+      "path": "01-技术/AI/RAG/医疗问答",
+      "description": "",
+      "enabled": true
+    },
+    {
+      "path": "01-技术/DevOps",
+      "description": "",
+      "enabled": true
+    },
+    {
+      "path": "01-技术/前端",
+      "description": "",
+      "enabled": true
+    },
+    {
+      "path": "01-技术/前端/React-Next",
+      "description": "",
+      "enabled": true
+    },
+    {
+      "path": "01-技术/前端/Vue",
+      "description": "",
+      "enabled": true
+    },
+    {
+      "path": "01-技术/后端",
+      "description": "",
+      "enabled": true
+    },
+    {
+      "path": "01-技术/后端/Go",
+      "description": "",
+      "enabled": true
+    },
+    {
+      "path": "01-技术/后端/Python",
+      "description": "",
+      "enabled": true
+    },
+    {
+      "path": "01-技术/架构设计",
+      "description": "",
+      "enabled": true
+    },
+    {
+      "path": "01-技术/逆向与爬虫",
+      "description": "",
+      "enabled": true
+    },
+    {
+      "path": "02-项目",
+      "description": "",
+      "enabled": true
+    },
+    {
+      "path": "02-项目/产品想法",
+      "description": "",
+      "enabled": true
+    },
+    {
+      "path": "02-项目/挂机脚本",
+      "description": "",
+      "enabled": true
+    },
+    {
+      "path": "02-项目/跨境电商",
+      "description": "",
+      "enabled": true
+    },
+    {
+      "path": "03-资源收藏",
+      "description": "",
+      "enabled": true
+    },
+    {
+      "path": "03-资源收藏/工具推荐",
+      "description": "",
+      "enabled": true
+    },
+    {
+      "path": "03-资源收藏/开源项目",
+      "description": "",
+      "enabled": true
+    },
+    {
+      "path": "03-资源收藏/技术文章",
+      "description": "",
+      "enabled": true
+    },
+    {
+      "path": "03-资源收藏/食品添加剂",
+      "description": "",
+      "enabled": true
+    },
+    {
+      "path": "04-个人",
+      "description": "",
+      "enabled": true
+    },
+    {
+      "path": "04-个人/理财",
+      "description": "",
+      "enabled": true
+    },
+    {
+      "path": "04-个人/生活",
+      "description": "",
+      "enabled": true
+    },
+    {
+      "path": "04-个人/生活/房产证",
+      "description": "",
+      "enabled": true
+    },
+    {
+      "path": "04-个人/翻译工作",
+      "description": "",
+      "enabled": true
+    },
+    {
+      "path": "Archives",
+      "description": "",
+      "enabled": true
+    },
+    {
+      "path": "Clippings",
+      "description": "",
+      "enabled": true
+    }
+  ],
+  "excludeFolders": [
+    ".obsidian",
+    ".trash",
+    "node_modules",
+    ".git"
+  ],
+  "moveMode": "smart",
+  "autoMoveThreshold": 0.85,
+  "minConfidence": 0.5,
+  "showNotification": true,
+  "language": "zh"
+}
